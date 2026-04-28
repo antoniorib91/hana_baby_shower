@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Noticia+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+
+
+/* #b688ac Lilas mais claro*/
+/* #a26394 Lilas */
+.bg-hana {
+    background-image: url('../lib/assets/background.png');
+}
+
+
+
+@theme {
+    --font-noticia: 'Noticia Text', serif;
+    --bg-hana: 'lib/assets/background.png'; 
+}
+
