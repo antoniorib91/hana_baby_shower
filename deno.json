@@ -1,0 +1,23 @@
+{
+  "tasks": {
+    "dev": "deno run --env-file -A npm:vite dev"
+  },
+  "nodeModulesDir": "auto",
+  "lint": {
+    "include": ["src/**/*.{ts,js,svelte}"],
+    "exclude": ["node_modules", ".svelte-kit", ".vite", "dist", "build"],
+    "rules": {
+      "tags": ["recommended"]
+    }
+  },
+  "allowScripts": {
+    "allow": ["npm:@firebase/util@1.15.0"],
+    "deny": [
+      "npm:esbuild@0.18.20",
+      "npm:esbuild@0.25.12",
+      "npm:esbuild@0.27.7",
+      "npm:protobufjs@7.5.6"
+    ]
+  },
+  "unstable": ["sloppy-imports", "fmt-component"]
+}

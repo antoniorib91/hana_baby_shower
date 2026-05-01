@@ -1,7 +1,7 @@
-
-export type ItemStatus = 'available' | 'unavailable' | 'reserved';
+export type ItemStatus = "available" | "unavailable";
 
 export interface Item {
+  id: string;
   title: string;
   description: string;
   imageUrl: string;
